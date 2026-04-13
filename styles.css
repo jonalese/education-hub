@@ -1,0 +1,152 @@
+/* General Styles */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+}
+
+header {
+  background-color: #0077b6;
+  color: white;
+  padding: 1rem;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  transition: background-color 0.3s;
+}
+
+nav ul li a:hover, nav ul li a.active {
+  background-color: #023e8a;
+  border-radius: 5px;
+}
+
+main {
+  padding: 2rem;
+}
+
+footer {
+  background-color: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 2rem;
+  background-color: #00b4d8;
+  color: white;
+  border-radius: 5px;
+}
+
+.hero h1 {
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn {
+  background-color: #023e8a;
+  color: white;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #03045e;
+}
+
+/* Subject Page */
+.subject-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.subject-card {
+  background-color: #00b4d8;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+
+.subject-card:hover {
+  transform: scale(1.05);
+}
+
+/* Study Tools Page */
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.tool-card {
+  background-color: #f4f4f4;
+  padding: 1rem;
+  border-radius: 5px;
+  flex: 1 1 30%;
+  text-align: center;
+}
+
+/* Community Page */
+.community-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.forum, .success-stories {
+  background-color: #f4f4f4;
+  padding: 1rem;
+  border-radius: 5px;
+  flex: 1 1 45%;
+  text-align: center;
+}
+
+/* About Us Page */
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.mission, .team, .get-involved {
+  background-color: #f4f4f4;
+  padding: 1rem;
+  border-radius: 5px;
+  flex: 1 1 30%;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  .subject-card, .tool-card, .forum, .success-stories, .mission, .team, .get-involved {
+    flex: 1 1 100%;
+  }
+}
